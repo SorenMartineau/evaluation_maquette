@@ -119,6 +119,16 @@ main{
                 margin-top: 10px;
 
                 text-align: center;
+
+                &:hover{
+                animation: titre-affiche-in-animation 3s forwards;
+                }
+
+                &:not(hover){
+                animation: titre-affiche-out-animation 3s forwards;
+                }
+
+
             }
         }
     }
@@ -198,6 +208,27 @@ footer{
         opacity: 60%;
         border-color: #fefefe00;
         transform: scale(1);
+    }
+}
+
+@keyframes titre-affiche-in-animation {
+    from{        
+        background-color: var(--blanc);
+        color: var(--noir);
+    }
+    to{        
+        background-color: var(--noir);
+        color: var(--blanc);
+    }
+}
+@keyframes titre-affiche-out-animation {
+    from{        
+        background-color: var(--noir);
+        color: var(--blanc);
+    }
+    to{        
+        background-color: var(--blanc);
+        color: var(--noir);
     }
 }
 
