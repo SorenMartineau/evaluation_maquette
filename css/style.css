@@ -97,6 +97,17 @@ main{
                 width: 80%;
                 margin: auto;
                 margin-bottom: 10px;
+
+                opacity: 60%;
+                border: 5px solid #fefefe00;
+
+                &:hover{
+                animation: affiche-in-animation 2s forwards;
+                }
+
+                &:not(hover){
+                animation: affiche-out-animation 2s forwards;
+                }
             }
 
             figcaption{
@@ -164,6 +175,27 @@ footer{
 }
 
 
+
+@keyframes affiche-in-animation {
+    from{        
+        opacity: 60%;
+        border-color: #fefefe00;
+    }
+    to{        
+        opacity: 100%;
+        border-color: #fefefe;
+    }
+}
+@keyframes affiche-out-animation {
+    from{        
+        opacity: 100%;
+        border-color: #fefefe;
+    }
+    to{        
+        opacity: 60%;
+        border-color: #fefefe00;
+    }
+}
 
 
 
