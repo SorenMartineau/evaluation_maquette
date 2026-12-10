@@ -1,10 +1,30 @@
 
+:root {
+  --noir: #000000;
+  --or: #a9994e;
+  --blanc: #fefefe;
+}
 
 
 
 
+body {
+    background-color: var(--noir);
+}
 
 
+
+header{
+
+}
+
+main{
+
+}
+
+footer{
+    
+}
 
 
 
