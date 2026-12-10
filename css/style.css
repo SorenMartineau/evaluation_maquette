@@ -180,20 +180,24 @@ footer{
     from{        
         opacity: 60%;
         border-color: #fefefe00;
+        transform: scale(1);
     }
     to{        
         opacity: 100%;
         border-color: #fefefe;
+        transform: scale(1.25);
     }
 }
 @keyframes affiche-out-animation {
     from{        
         opacity: 100%;
         border-color: #fefefe;
+        transform: scale(1.25);
     }
     to{        
         opacity: 60%;
         border-color: #fefefe00;
+        transform: scale(1);
     }
 }
 
